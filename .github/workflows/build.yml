@@ -117,7 +117,7 @@ jobs:
   ios:
     name: Build unsigned IPA
     needs: check
-    runs-on: macos-15
+    runs-on: macos-15-intel
     steps:
       # actions/checkout can't fetch SHA-256 repositories like this one.
       - name: Check out
